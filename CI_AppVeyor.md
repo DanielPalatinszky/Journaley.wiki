@@ -12,3 +12,4 @@ CI beüzemelése:
     * Tomi ismét update-elte a gitignore fájlt
     * ebben a fájlban a build előtt engedélyeztük a nuget restore-t
     * így már lefordult a program és 22 tesztből 8 átment és 14 elhasalt ==> WIN!!!
+![results](http://i65.tinypic.com/2iqnvc4.jpg)
