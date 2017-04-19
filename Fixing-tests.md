@@ -5,4 +5,4 @@ Nyitottunk egy issue-t erre: [link](https://github.com/NewBoy22/Journaley/issues
 * Decimal parse fix invariant culture-t használatával: [link](https://github.com/NewBoy22/Journaley/commit/39bc8e704855a25ba4daf54c976424c3fe4b0364)
 * CultureInfo és path fix-ek: [link](https://github.com/NewBoy22/Journaley/commit/31111d6a520b50b88548012a0dd9258f4312d984)
 
-A hibajavítások az összes teszt sikeresen lefutott és az AppVeyor is sikeresen build-elt.
+A hibajavítások után az összes teszt sikeresen lefutott és az AppVeyor is sikeresen build-elt.
