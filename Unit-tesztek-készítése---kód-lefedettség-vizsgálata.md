@@ -1,0 +1,10 @@
+### Unit tesztek készítése után mindig megvizsgáltuk a kódlefedettséget, amely folyamatosan nőtt.
+### Kezdeti lefedettség:
+![](https://cloud.githubusercontent.com/assets/9095068/25536097/c272f8a6-2c39-11e7-88b4-a908fbea9201.png)
+
+### A commit-ok és a lefedettség változások:
+* [Entry star, photo and tag tests](https://github.com/NewBoy22/Journaley/commit/3f6f7f9184f507e5137db3f93d44e4eec8eb2c9f)
+   <br/>![](https://cloud.githubusercontent.com/assets/9095068/25540468/7369a482-2c4b-11e7-80b1-a582a969f9c5.png)
+* [test HasPassword, IsEmptyEntry](https://github.com/NewBoy22/Journaley/commit/9b860aae9c31b7679e53dfcc1422aff2d02dfee1)
+   <br/>![](https://cloud.githubusercontent.com/assets/17437870/25615024/2ed024da-2f35-11e7-8bf9-cd6c80044dba.png)
+
