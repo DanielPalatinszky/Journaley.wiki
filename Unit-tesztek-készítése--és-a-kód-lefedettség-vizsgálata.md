@@ -2,6 +2,8 @@
 ### Kezdeti lefedettség:
 ![](https://cloud.githubusercontent.com/assets/9095068/25536097/c272f8a6-2c39-11e7-88b4-a908fbea9201.png)
 
+### Nagyban megnehezítette a unit tesztek készítését, hogy az "üzleti logika" jelentős része a windows form alkalmazásban a form-okban lett megírva (code behind). Ezért nehezen lehetett találni olyan kódot, melyet lehet is tesztelni, hisz nem akartuk kiszervezni a függvényeket a form-okból (átszervezve az egész alkalmazás struktúráját).
+
 ### A commit-ok és a lefedettség változások:
 * [Entry star, photo and tag tests](https://github.com/NewBoy22/Journaley/commit/3f6f7f9184f507e5137db3f93d44e4eec8eb2c9f)
    <br/>![](https://cloud.githubusercontent.com/assets/9095068/25540468/7369a482-2c4b-11e7-80b1-a582a969f9c5.png)
