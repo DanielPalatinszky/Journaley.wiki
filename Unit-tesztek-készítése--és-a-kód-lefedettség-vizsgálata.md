@@ -1,4 +1,4 @@
-### Nagyban megnehezítette a unit tesztek készítését, hogy az "üzleti logika" jelentős része a windows form alkalmazásban a form-okban lett megírva (code behind). Ezért nehezen lehetett találni olyan kódot, melyet lehet is tesztelni. Annyira merev az alkalmazás architektúrája, hogy a kérdéses részek kiszervezés a form-okból csak komoly változtatások árán valósulhatott volna meg (átszervezve az egész alkalmazás struktúráját).
+### Nagyban megnehezítette a unit tesztek készítését, hogy az "üzleti logika" jelentős része a windows form alkalmazásban a form-okban lett megírva (code behind). Ezért nehezen lehetett találni olyan kódot, melyet lehet is tesztelni. Annyira merev az alkalmazás architektúrája, hogy a kérdéses részek kiszervezés a form-okból csak komoly változtatások árán valósulhatott volna meg (átszervezve az egész alkalmazás struktúráját).(UPDATE: találtunk egy viszonylag egyszerű megoldást amivel lehet tesztelni a form-okat, de a refaktorálást nem váltja ki.)
 
 ### Unit tesztek készítése után mindig megvizsgáltuk a kódlefedettséget, amely folyamatosan nőtt.
 ### Kezdeti lefedettség:
