@@ -9,4 +9,7 @@
    <br/>![](https://cloud.githubusercontent.com/assets/9095068/25540468/7369a482-2c4b-11e7-80b1-a582a969f9c5.png)
 * [test HasPassword, IsEmptyEntry](https://github.com/NewBoy22/Journaley/commit/9b860aae9c31b7679e53dfcc1422aff2d02dfee1)
    <br/>![](https://cloud.githubusercontent.com/assets/17437870/25615024/2ed024da-2f35-11e7-8bf9-cd6c80044dba.png)
+* [coded UI test](https://github.com/NewBoy22/Journaley/commit/19c0959942b02b236ea6b5693155ad93e77851ab)
+[test Entry starred and entry tags](https://github.com/NewBoy22/Journaley/commit/2cb6dfc036ed0834af230c08be55a0d380434abd)
+   <br/>![](https://cloud.githubusercontent.com/assets/17437622/25706282/42c9b0f8-30e0-11e7-8ec6-fc05b3c33e8c.png)
 
