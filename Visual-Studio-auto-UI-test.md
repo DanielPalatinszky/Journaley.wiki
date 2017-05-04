@@ -15,4 +15,6 @@
 
 ### References
 Issue:
-https://github.com/NewBoy22/Journaley/issues/9
+https://github.com/NewBoy22/Journaley/issues/9<br/>
+VS coded UI test howto:
+https://msdn.microsoft.com/en-us/library/dd286726.aspx 
